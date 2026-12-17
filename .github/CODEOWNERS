@@ -1,0 +1,9 @@
+# Replace the placeholders with each person's GitHub username, then turn on
+# "Require review from Code Owners" in Settings > Branches.
+/notebooks/01_data_cleaning.ipynb            @DATA_LEAD_USERNAME
+/data/                                       @DATA_LEAD_USERNAME
+/notebooks/02_analysis_eda_segmentation.ipynb @ANALYSIS_LEAD_USERNAME
+/notebooks/03_modelling.ipynb                @MODELLING_LEAD_USERNAME
+/models/                                     @MODELLING_LEAD_USERNAME
+/src/                                        @MODELLING_LEAD_USERNAME
+/README.md                                   @MODELLING_LEAD_USERNAME
