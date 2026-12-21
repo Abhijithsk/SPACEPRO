@@ -1,0 +1,28 @@
+model,accuracy,macro_F1,balanced_acc,rare_recall,sec,scheme,macro_F1_sd,fit_s
+Logistic Regression,0.9357,0.7633,0.9137,0.8976,2.8771,Random split (5 folds),,
+K-Nearest Neighbours,0.9848,0.8947,0.8804,0.794,0.2456,Random split (5 folds),,
+SVM (RBF),0.9797,0.8593,0.9149,0.856,0.4389,Random split (5 folds),,
+Decision Tree,0.9703,0.8206,0.867,0.7798,0.089,Random split (5 folds),,
+Random Forest,0.989,0.9002,0.8722,0.7607,1.0799,Random split (5 folds),,
+Extra Trees,0.9897,0.9115,0.8934,0.8024,0.8563,Random split (5 folds),,
+Gradient Boosting,0.9883,0.8954,0.8863,0.7857,4.0197,Random split (5 folds),,
+LightGBM,0.9897,0.9038,0.892,0.794,2.1879,Random split (5 folds),,
+Majority baseline,0.86,0.2312,0.25,0.0,0.0725,Random split (5 folds),,
+Logistic Regression,0.7396,0.494,0.6155,0.2819,,Unseen operators (3 x 5 folds),0.106,0.3065
+K-Nearest Neighbours,0.8392,0.518,0.5515,0.1088,,Unseen operators (3 x 5 folds),0.1014,0.0749
+SVM (RBF),0.9108,0.5356,0.599,0.1351,,Unseen operators (3 x 5 folds),0.084,0.27
+Decision Tree,0.8972,0.5382,0.5891,0.1674,,Unseen operators (3 x 5 folds),0.1063,0.1091
+Random Forest,0.9418,0.5956,0.6029,0.1558,,Unseen operators (3 x 5 folds),0.1046,0.9075
+Extra Trees,0.9229,0.557,0.5883,0.1543,,Unseen operators (3 x 5 folds),0.0959,1.0335
+Gradient Boosting,0.9356,0.5929,0.6192,0.1755,,Unseen operators (3 x 5 folds),0.1003,3.7557
+LightGBM,0.9343,0.6121,0.618,0.1708,,Unseen operators (3 x 5 folds),0.1048,1.1943
+Majority baseline,0.7848,0.2422,0.2778,0.0,,Unseen operators (3 x 5 folds),0.0379,0.0526
+Logistic Regression,0.9708,0.6019,0.8369,0.746,,"Time split (train to 2019, test 2020 to 2022)",,
+K-Nearest Neighbours,0.9871,0.6677,0.7958,0.6746,,"Time split (train to 2019, test 2020 to 2022)",,
+SVM (RBF),0.9831,0.7055,0.8805,0.8175,,"Time split (train to 2019, test 2020 to 2022)",,
+Decision Tree,0.9782,0.6781,0.7983,0.6746,,"Time split (train to 2019, test 2020 to 2022)",,
+Random Forest,0.9966,0.9053,0.8579,0.746,,"Time split (train to 2019, test 2020 to 2022)",,
+Extra Trees,0.994,0.8317,0.8978,0.8175,,"Time split (train to 2019, test 2020 to 2022)",,
+Gradient Boosting,0.9934,0.7418,0.7709,0.5635,,"Time split (train to 2019, test 2020 to 2022)",,
+LightGBM,0.9928,0.7494,0.8064,0.6349,,"Time split (train to 2019, test 2020 to 2022)",,
+Majority baseline,0.9808,0.2476,0.25,0.0,,"Time split (train to 2019, test 2020 to 2022)",,
