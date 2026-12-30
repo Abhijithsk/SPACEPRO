@@ -1,0 +1,4 @@
+model,"macro-F1 (unseen operators, mean)",accuracy
+LightGBM (default),0.6,0.933
+LightGBM tuned,0.639,0.936
+LightGBM tuned + class thresholds,0.63,0.93
