@@ -1,0 +1,628 @@
+{
+  "source_sha256": "453ffad7dcc61c78a18dd3ecac791ada183279c2daf151d5bc1fdc51ff9c51d6",
+  "catalogue_rows": 5463,
+  "synthetic_rows": 1002,
+  "total_rows": 6465,
+  "classes_matched": 6465,
+  "max_probability_difference": 2.220446049250313e-16,
+  "tree_count": 540,
+  "feature_count": 68,
+  "fixtures": [
+    {
+      "features": {
+        "Country of Operator/Owner": "USA",
+        "Users": "Commercial",
+        "Purpose Group": "Earth Observation",
+        "Launch Site": "Satish Dhawan Space Centre",
+        "Launch Vehicle": "PSLV",
+        "Launch Mass (kg.)": 22.0,
+        "Launch Year": 2019.0,
+        "Expected Lifetime": 0.5,
+        "Batch Size": 1.0,
+        "Operator Size": 1.0,
+        "Name Stem Count": 1.0
+      },
+      "orbit": "LEO",
+      "raw_probabilities": {
+        "Elliptical": 0.01042531226458752,
+        "GEO": 0.004141161312305564,
+        "LEO": 0.9747082010956679,
+        "MEO": 0.01072532532743897
+      },
+      "scores": {
+        "Elliptical": 0.0030920291040047168,
+        "GEO": 0.0004889637340321572,
+        "LEO": 0.9871029607808102,
+        "MEO": 0.009316046381152928
+      }
+    },
+    {
+      "features": {
+        "Country of Operator/Owner": "__missing__",
+        "Users": "__missing__",
+        "Purpose Group": "__missing__",
+        "Launch Site": "__missing__",
+        "Launch Vehicle": "__missing__",
+        "Launch Mass (kg.)": null,
+        "Launch Year": null,
+        "Expected Lifetime": null,
+        "Batch Size": null,
+        "Operator Size": null,
+        "Name Stem Count": null
+      },
+      "orbit": "LEO",
+      "raw_probabilities": {
+        "Elliptical": 0.004523162729259558,
+        "GEO": 0.004317961804238223,
+        "LEO": 0.9886906812040706,
+        "MEO": 0.0024681942624317217
+      },
+      "scores": {
+        "Elliptical": 0.0013345011915544417,
+        "GEO": 0.0005071723277895512,
+        "LEO": 0.9960256609072545,
+        "MEO": 0.0021326655734013925
+      }
+    },
+    {
+      "features": {
+        "Country of Operator/Owner": "China",
+        "Users": "__missing__",
+        "Purpose Group": "__missing__",
+        "Launch Site": "Other",
+        "Launch Vehicle": "PSLV",
+        "Launch Mass (kg.)": 619789.5995128915,
+        "Launch Year": 1990,
+        "Expected Lifetime": 702.9155842610357,
+        "Batch Size": 398406,
+        "Operator Size": null,
+        "Name Stem Count": null
+      },
+      "orbit": "LEO",
+      "raw_probabilities": {
+        "Elliptical": 0.028399142034760964,
+        "GEO": 0.28564741919803954,
+        "LEO": 0.6739999114483879,
+        "MEO": 0.011953527318811538
+      },
+      "scores": {
+        "Elliptical": 0.01145805538863567,
+        "GEO": 0.045881330364787344,
+        "LEO": 0.9285362651632532,
+        "MEO": 0.014124349083323757
+      }
+    },
+    {
+      "features": {
+        "Country of Operator/Owner": "Israel",
+        "Users": "Government/Military",
+        "Purpose Group": "Communications",
+        "Launch Site": "Wenchang Space Center",
+        "Launch Vehicle": "Atlas 5",
+        "Launch Mass (kg.)": 91072.49025737625,
+        "Launch Year": 1961,
+        "Expected Lifetime": 883.0234129281247,
+        "Batch Size": 388305,
+        "Operator Size": null,
+        "Name Stem Count": 666059
+      },
+      "orbit": "LEO",
+      "raw_probabilities": {
+        "Elliptical": 0.03203122267224223,
+        "GEO": 0.3656836951312635,
+        "LEO": 0.5912070780834652,
+        "MEO": 0.011078004113029115
+      },
+      "scores": {
+        "Elliptical": 0.014371758638499954,
+        "GEO": 0.06531937117532337,
+        "LEO": 0.9057521146980768,
+        "MEO": 0.014556755488099989
+      }
+    },
+    {
+      "features": {
+        "Country of Operator/Owner": "Israel",
+        "Users": "Government/Civil",
+        "Purpose Group": "Technology Development",
+        "Launch Site": "Xichang Satellite Launch Center",
+        "Launch Vehicle": "Falcon 9",
+        "Launch Mass (kg.)": 408146.7740224286,
+        "Launch Year": 2042,
+        "Expected Lifetime": null,
+        "Batch Size": 227180,
+        "Operator Size": null,
+        "Name Stem Count": 64203
+      },
+      "orbit": "LEO",
+      "raw_probabilities": {
+        "Elliptical": 0.01322383367266349,
+        "GEO": 0.15563316556702622,
+        "LEO": 0.8189982696728204,
+        "MEO": 0.012144731087489855
+      },
+      "scores": {
+        "Elliptical": 0.004548555989982677,
+        "GEO": 0.02131171098554923,
+        "LEO": 0.9619056693509271,
+        "MEO": 0.012234063673540952
+      }
+    },
+    {
+      "features": {
+        "Country of Operator/Owner": "Russia",
+        "Users": "Civil/Government",
+        "Purpose Group": "Earth Observation",
+        "Launch Site": "Taiyuan Launch Center",
+        "Launch Vehicle": "Ariane 5 ECA",
+        "Launch Mass (kg.)": 488993.73208910617,
+        "Launch Year": 2095,
+        "Expected Lifetime": 874.1794147514519,
+        "Batch Size": 245635,
+        "Operator Size": null,
+        "Name Stem Count": 585789
+      },
+      "orbit": "LEO",
+      "raw_probabilities": {
+        "Elliptical": 0.02820936117523402,
+        "GEO": 0.2535960716062453,
+        "LEO": 0.696231127360043,
+        "MEO": 0.02196343985847779
+      },
+      "scores": {
+        "Elliptical": 0.010972963389024726,
+        "GEO": 0.03927111215234928,
+        "LEO": 0.9247353253344817,
+        "MEO": 0.025020599124144217
+      }
+    },
+    {
+      "features": {
+        "Country of Operator/Owner": "China",
+        "Users": "Communications",
+        "Purpose Group": "Other",
+        "Launch Site": "Tanegashima Space Center",
+        "Launch Vehicle": "Vega",
+        "Launch Mass (kg.)": null,
+        "Launch Year": 2036,
+        "Expected Lifetime": 238.14539605825124,
+        "Batch Size": 820951,
+        "Operator Size": 279773,
+        "Name Stem Count": 153890
+      },
+      "orbit": "LEO",
+      "raw_probabilities": {
+        "Elliptical": 0.006882646310904062,
+        "GEO": 0.019745148781370854,
+        "LEO": 0.9691234649733722,
+        "MEO": 0.004248739934352898
+      },
+      "scores": {
+        "Elliptical": 0.0020629542641187708,
+        "GEO": 0.0023561045495987315,
+        "LEO": 0.9918513522939586,
+        "MEO": 0.003729588892323893
+      }
+    },
+    {
+      "features": {
+        "Country of Operator/Owner": "ESA",
+        "Users": "Government/Commercial/Military",
+        "Purpose Group": "__missing__",
+        "Launch Site": "Baikonur Cosmodrome",
+        "Launch Vehicle": "Ariane 5 ECA",
+        "Launch Mass (kg.)": 203755.44628067757,
+        "Launch Year": 2038,
+        "Expected Lifetime": null,
+        "Batch Size": 891656,
+        "Operator Size": 127654,
+        "Name Stem Count": 460346
+      },
+      "orbit": "LEO",
+      "raw_probabilities": {
+        "Elliptical": 0.030764723634866407,
+        "GEO": 0.1556414404173333,
+        "LEO": 0.7974819248000373,
+        "MEO": 0.016111911147762854
+      },
+      "scores": {
+        "Elliptical": 0.010745798271909456,
+        "GEO": 0.02164267344934498,
+        "LEO": 0.9511299275056447,
+        "MEO": 0.016481600773100832
+      }
+    },
+    {
+      "features": {
+        "Country of Operator/Owner": "Israel",
+        "Users": "Government/Civil",
+        "Purpose Group": "Technology Development",
+        "Launch Site": "Plesetsk Cosmodrome",
+        "Launch Vehicle": "Ariane 5",
+        "Launch Mass (kg.)": 497625.2881234879,
+        "Launch Year": null,
+        "Expected Lifetime": 594.7323357779973,
+        "Batch Size": 351529,
+        "Operator Size": 314762,
+        "Name Stem Count": 594758
+      },
+      "orbit": "LEO",
+      "raw_probabilities": {
+        "Elliptical": 0.03345900250309393,
+        "GEO": 0.2876891181433191,
+        "LEO": 0.6662385500063385,
+        "MEO": 0.012613329347248622
+      },
+      "scores": {
+        "Elliptical": 0.013602137554920868,
+        "GEO": 0.04656049706107708,
+        "LEO": 0.9248201096886275,
+        "MEO": 0.015017255695374496
+      }
+    },
+    {
+      "features": {
+        "Country of Operator/Owner": "Germany",
+        "Users": "Communications",
+        "Purpose Group": "Communications",
+        "Launch Site": "Xichang Satellite Launch Center",
+        "Launch Vehicle": "Falcon 9",
+        "Launch Mass (kg.)": 515206.2629130207,
+        "Launch Year": 1964,
+        "Expected Lifetime": 83.27445364738084,
+        "Batch Size": null,
+        "Operator Size": 381925,
+        "Name Stem Count": 559285
+      },
+      "orbit": "LEO",
+      "raw_probabilities": {
+        "Elliptical": 0.019977118633789186,
+        "GEO": 0.31769197202470717,
+        "LEO": 0.6517699851941667,
+        "MEO": 0.010560924147336921
+      },
+      "scores": {
+        "Elliptical": 0.008313815118092158,
+        "GEO": 0.05263489419728065,
+        "LEO": 0.926179584914063,
+        "MEO": 0.012871705770564176
+      }
+    },
+    {
+      "features": {
+        "Country of Operator/Owner": "India",
+        "Users": "__missing__",
+        "Purpose Group": "Navigation/Global Positioning",
+        "Launch Site": "Baikonur Cosmodrome",
+        "Launch Vehicle": "PSLV",
+        "Launch Mass (kg.)": 765231.798429496,
+        "Launch Year": null,
+        "Expected Lifetime": 118.79473948013741,
+        "Batch Size": 959903,
+        "Operator Size": 669362,
+        "Name Stem Count": 903698
+      },
+      "orbit": "LEO",
+      "raw_probabilities": {
+        "Elliptical": 0.011845195266536612,
+        "GEO": 0.2930961590101666,
+        "LEO": 0.45173761022654557,
+        "MEO": 0.24332103549675121
+      },
+      "scores": {
+        "Elliptical": 0.004969435432499004,
+        "GEO": 0.04895250888470471,
+        "LEO": 0.6471193872490063,
+        "MEO": 0.29895866843379004
+      }
+    },
+    {
+      "features": {
+        "Country of Operator/Owner": "Other",
+        "Users": "Civil",
+        "Purpose Group": "Technology Development",
+        "Launch Site": "Cape Canaveral",
+        "Launch Vehicle": "__missing__",
+        "Launch Mass (kg.)": 662476.2085629336,
+        "Launch Year": null,
+        "Expected Lifetime": 72.17786982477459,
+        "Batch Size": 881526,
+        "Operator Size": 247689,
+        "Name Stem Count": 27373
+      },
+      "orbit": "LEO",
+      "raw_probabilities": {
+        "Elliptical": 0.020686221537124523,
+        "GEO": 0.40644056557661173,
+        "LEO": 0.561084072611877,
+        "MEO": 0.011789140274386815
+      },
+      "scores": {
+        "Elliptical": 0.009698780460174786,
+        "GEO": 0.07586352257474557,
+        "LEO": 0.8982500114224488,
+        "MEO": 0.01618768554263088
+      }
+    },
+    {
+      "features": {
+        "Country of Operator/Owner": "ESA",
+        "Users": "Commercial",
+        "Purpose Group": "Navigation/Global Positioning",
+        "Launch Site": "Baikonur Cosmodrome",
+        "Launch Vehicle": "Other",
+        "Launch Mass (kg.)": 853330.7558908146,
+        "Launch Year": 1993,
+        "Expected Lifetime": 70.10257239938578,
+        "Batch Size": 659079,
+        "Operator Size": 116846,
+        "Name Stem Count": 107645
+      },
+      "orbit": "LEO",
+      "raw_probabilities": {
+        "Elliptical": 0.05095229528649394,
+        "GEO": 0.18643326562653997,
+        "LEO": 0.6064389097854775,
+        "MEO": 0.15617552930148856
+      },
+      "scores": {
+        "Elliptical": 0.019203580205879214,
+        "GEO": 0.02797318114878934,
+        "LEO": 0.7804387821090226,
+        "MEO": 0.17238445653630885
+      }
+    },
+    {
+      "features": {
+        "Country of Operator/Owner": "Spain",
+        "Users": "Military/Commercial",
+        "Purpose Group": "__missing__",
+        "Launch Site": "__missing__",
+        "Launch Vehicle": "Long March 4B",
+        "Launch Mass (kg.)": 292449.7522467146,
+        "Launch Year": 1989,
+        "Expected Lifetime": 163.51493019047336,
+        "Batch Size": null,
+        "Operator Size": 542880,
+        "Name Stem Count": 141859
+      },
+      "orbit": "LEO",
+      "raw_probabilities": {
+        "Elliptical": 0.044484549513085794,
+        "GEO": 0.22789963293496793,
+        "LEO": 0.7026596420718166,
+        "MEO": 0.024956175480129576
+      },
+      "scores": {
+        "Elliptical": 0.01705979493648907,
+        "GEO": 0.03479431054531345,
+        "LEO": 0.9201167845794187,
+        "MEO": 0.028029109938778878
+      }
+    },
+    {
+      "features": {
+        "Country of Operator/Owner": "Luxembourg",
+        "Users": "Military/Civil",
+        "Purpose Group": "__missing__",
+        "Launch Site": "Xichang Satellite Launch Center",
+        "Launch Vehicle": "Long March 2D",
+        "Launch Mass (kg.)": 747343.7066486278,
+        "Launch Year": 1975,
+        "Expected Lifetime": 437.70529618575307,
+        "Batch Size": 38302,
+        "Operator Size": 494464,
+        "Name Stem Count": null
+      },
+      "orbit": "LEO",
+      "raw_probabilities": {
+        "Elliptical": 0.026431328216553623,
+        "GEO": 0.2969750276619099,
+        "LEO": 0.6640576695871597,
+        "MEO": 0.012535974534376845
+      },
+      "scores": {
+        "Elliptical": 0.010793451665077372,
+        "GEO": 0.04827933670236004,
+        "LEO": 0.9259349852565677,
+        "MEO": 0.014992226375994866
+      }
+    },
+    {
+      "features": {
+        "Country of Operator/Owner": "China",
+        "Users": "Earth Observation",
+        "Purpose Group": "Technology Development",
+        "Launch Site": "Baikonur Cosmodrome",
+        "Launch Vehicle": "Long March 3B",
+        "Launch Mass (kg.)": 907407.6150163905,
+        "Launch Year": 1969,
+        "Expected Lifetime": null,
+        "Batch Size": 671553,
+        "Operator Size": 274469,
+        "Name Stem Count": 144751
+      },
+      "orbit": "LEO",
+      "raw_probabilities": {
+        "Elliptical": 0.025939919592555878,
+        "GEO": 0.12117728378039619,
+        "LEO": 0.8334890043954081,
+        "MEO": 0.019393792231639794
+      },
+      "scores": {
+        "Elliptical": 0.008713536791957032,
+        "GEO": 0.016204926188092095,
+        "LEO": 0.9560025527886792,
+        "MEO": 0.019078984231271662
+      }
+    },
+    {
+      "features": {
+        "Country of Operator/Owner": "__missing__",
+        "Users": "Military/Civil",
+        "Purpose Group": "__missing__",
+        "Launch Site": "Jiuquan Satellite Launch Center",
+        "Launch Vehicle": "__missing__",
+        "Launch Mass (kg.)": 947834.711182556,
+        "Launch Year": null,
+        "Expected Lifetime": 483.7309579367026,
+        "Batch Size": 164049,
+        "Operator Size": 536863,
+        "Name Stem Count": 446641
+      },
+      "orbit": "LEO",
+      "raw_probabilities": {
+        "Elliptical": 0.018057551834928014,
+        "GEO": 0.3038358728554733,
+        "LEO": 0.6683818185174889,
+        "MEO": 0.009724756792109804
+      },
+      "scores": {
+        "Elliptical": 0.0073712731556847075,
+        "GEO": 0.04937677069143826,
+        "LEO": 0.9316259901048776,
+        "MEO": 0.011625966047999389
+      }
+    },
+    {
+      "features": {
+        "Country of Operator/Owner": "Japan",
+        "Users": "Military/Commercial",
+        "Purpose Group": "Communications",
+        "Launch Site": "Satish Dhawan Space Centre",
+        "Launch Vehicle": "Falcon 9",
+        "Launch Mass (kg.)": 95855.7322813774,
+        "Launch Year": 2082,
+        "Expected Lifetime": 536.9059501421349,
+        "Batch Size": null,
+        "Operator Size": null,
+        "Name Stem Count": 566334
+      },
+      "orbit": "LEO",
+      "raw_probabilities": {
+        "Elliptical": 0.011825553915695643,
+        "GEO": 0.4240828412329799,
+        "LEO": 0.54500206202141,
+        "MEO": 0.01908954282991444
+      },
+      "scores": {
+        "Elliptical": 0.005637931633308622,
+        "GEO": 0.08049131333623452,
+        "LEO": 0.8872168707956947,
+        "MEO": 0.026653884234762146
+      }
+    },
+    {
+      "features": {
+        "Country of Operator/Owner": "Multinational",
+        "Users": "Commercial",
+        "Purpose Group": "Earth Observation",
+        "Launch Site": "Vandenberg AFB",
+        "Launch Vehicle": "Long March 2D",
+        "Launch Mass (kg.)": 869097.7150961489,
+        "Launch Year": 2082,
+        "Expected Lifetime": 510.6978841822786,
+        "Batch Size": 504468,
+        "Operator Size": 122266,
+        "Name Stem Count": 118190
+      },
+      "orbit": "LEO",
+      "raw_probabilities": {
+        "Elliptical": 0.016140189428397195,
+        "GEO": 0.0829671544287495,
+        "LEO": 0.8826780144635855,
+        "MEO": 0.01821464167926776
+      },
+      "scores": {
+        "Elliptical": 0.005179011432840444,
+        "GEO": 0.010598500810333667,
+        "LEO": 0.9671055709024018,
+        "MEO": 0.017116916854424156
+      }
+    },
+    {
+      "features": {
+        "Country of Operator/Owner": "Germany",
+        "Users": "Civil",
+        "Purpose Group": "Communications",
+        "Launch Site": "Tanegashima Space Center",
+        "Launch Vehicle": "Soyuz-2.1b",
+        "Launch Mass (kg.)": 808471.327097226,
+        "Launch Year": 2094,
+        "Expected Lifetime": 951.7354044307649,
+        "Batch Size": null,
+        "Operator Size": 289735,
+        "Name Stem Count": 482041
+      },
+      "orbit": "LEO",
+      "raw_probabilities": {
+        "Elliptical": 0.02160477815808095,
+        "GEO": 0.4769379351753052,
+        "LEO": 0.4896127834877039,
+        "MEO": 0.011844503178910004
+      },
+      "scores": {
+        "Elliptical": 0.011264384821193985,
+        "GEO": 0.0989964302778742,
+        "LEO": 0.8716532408526843,
+        "MEO": 0.018085944048247496
+      }
+    },
+    {
+      "features": {
+        "Country of Operator/Owner": "ESA",
+        "Users": "__missing__",
+        "Purpose Group": "__missing__",
+        "Launch Site": "Plesetsk Cosmodrome",
+        "Launch Vehicle": "Electron",
+        "Launch Mass (kg.)": 849881.9752483893,
+        "Launch Year": 2035,
+        "Expected Lifetime": 415.4468920559313,
+        "Batch Size": 959462,
+        "Operator Size": null,
+        "Name Stem Count": 855961
+      },
+      "orbit": "LEO",
+      "raw_probabilities": {
+        "Elliptical": 0.03823044957514048,
+        "GEO": 0.2409181390376801,
+        "LEO": 0.703797708008965,
+        "MEO": 0.017053703378214446
+      },
+      "scores": {
+        "Elliptical": 0.014776551502470862,
+        "GEO": 0.03707090483065546,
+        "LEO": 0.9288484659133289,
+        "MEO": 0.01930407775354472
+      }
+    },
+    {
+      "features": {
+        "Country of Operator/Owner": "Luxembourg",
+        "Users": "Commercial/Government",
+        "Purpose Group": "Earth Observation",
+        "Launch Site": "Guiana Space Center",
+        "Launch Vehicle": "Other",
+        "Launch Mass (kg.)": 623980.6078979294,
+        "Launch Year": 2095,
+        "Expected Lifetime": null,
+        "Batch Size": null,
+        "Operator Size": null,
+        "Name Stem Count": 632160
+      },
+      "orbit": "LEO",
+      "raw_probabilities": {
+        "Elliptical": 0.022639708350301886,
+        "GEO": 0.14166513863590544,
+        "LEO": 0.7965446698669764,
+        "MEO": 0.039150483146816406
+      },
+      "scores": {
+        "Elliptical": 0.007770525925090847,
+        "GEO": 0.019357201764002675,
+        "LEO": 0.9335187709497926,
+        "MEO": 0.03935350136111378
+      }
+    }
+  ]
+}

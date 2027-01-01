@@ -1,0 +1,78 @@
+{
+  "created": "2026-12-30T15:36:56",
+  "task": "Predict a satellite's orbit class (LEO, MEO, GEO, elliptical) from launch and mission information",
+  "data": "UCS Satellite Database, 1 May 2022 snapshot; 5463 labelled satellites, 623 operators",
+  "model": "LightGBM (Optuna-tuned) with per-class probability weights",
+  "classes": [
+    "Elliptical",
+    "GEO",
+    "LEO",
+    "MEO"
+  ],
+  "class_weights": {
+    "Elliptical": 0.628,
+    "GEO": 0.25,
+    "LEO": 2.144,
+    "MEO": 1.839
+  },
+  "best_params": {
+    "n_estimators": 135,
+    "learning_rate": 0.03140601675761342,
+    "num_leaves": 10,
+    "min_child_samples": 15,
+    "subsample": 0.7554709158757928,
+    "colsample_bytree": 0.6356745158869479,
+    "reg_lambda": 2.0651425578959257,
+    "subsample_freq": 1
+  },
+  "inputs": [
+    "Country of Operator/Owner",
+    "Users",
+    "Purpose Group",
+    "Launch Site",
+    "Launch Vehicle",
+    "Launch Mass (kg.)",
+    "Launch Year",
+    "Expected Lifetime",
+    "Batch Size",
+    "Operator Size",
+    "Name Stem Count"
+  ],
+  "excluded_by_design": [
+    "Perigee (km)",
+    "Apogee (km)",
+    "Inclination (degrees)",
+    "Eccentricity",
+    "Period (minutes)",
+    "Type of Orbit"
+  ],
+  "evaluation": "operator-grouped 5-fold cross-validation, repeated; macro-F1 headline",
+  "metrics": {
+    "unseen_operators_macro_F1_mean": 0.6296,
+    "partition0_macro_F1": 0.6117,
+    "partition0_macro_F1_95ci": [
+      0.4812,
+      0.7019
+    ],
+    "partition0_recall": {
+      "Elliptical": 0.133,
+      "GEO": 0.899,
+      "LEO": 0.976,
+      "MEO": 0.393
+    },
+    "calibration_ECE": {
+      "raw probabilities": 0.0288,
+      "after class thresholds": 0.0255
+    }
+  },
+  "limitations": [
+    "MEO and elliptical have few examples; scores for them are uncertain",
+    "2022 snapshot; the mix of orbits has shifted towards LEO",
+    "Constellation features are computed from the whole catalogue"
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "sklearn": "1.6.1",
+    "lightgbm": "4.7.0"
+  }
+}

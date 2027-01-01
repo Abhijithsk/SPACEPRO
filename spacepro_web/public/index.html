@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SPACEPRO — Orbit Intelligence</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src="data.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="reading-progress" aria-hidden="true"></div><canvas id="stars" aria-hidden="true"></canvas>
+<div class="cursor-aura" aria-hidden="true"></div>
+<header class="header">
+  <a class="brand" href="#home"><span class="brandmark"><i></i></span><span>SPACE<span>PRO</span><small>ORBIT INTELLIGENCE</small></span></a>
+  <nav aria-label="Primary navigation"><a href="#home" class="active">Home</a><a href="#orbit-lab">Orbit lab</a><a href="#analytics">Analytics</a><a href="#models">Models</a><a href="#prediction">Prediction</a></nav>
+  <button id="motion-toggle" class="utility" aria-pressed="true"><span class="motion-dot"></span><span id="motion-label">Motion on</span></button>
+</header>
+<main id="main">
+<section id="home" class="hero section">
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <div class="overline"><span class="status-dot"></span> SPACE & SATELLITE ANALYTICS</div>
+      <h1>Beyond the sky.<br><span>Decode the orbit.</span></h1>
+      <p class="lede">Explore the satellite catalogue, discover orbital patterns, and predict an orbit class from mission and launch information using the trained SPACEPRO model.</p>
+      <div class="hero-actions"><a class="button primary magnetic" href="#orbit-lab">Launch orbit lab <span>→</span></a><a class="button secondary magnetic" href="#prediction">Prediction lab <span>→</span></a></div>
+      <div class="source-line"><i></i> UCS Satellite Database · May 2022 snapshot</div>
+    </div>
+    <div class="hero-visual" id="hero-scene" role="img" aria-label="Animated conceptual orbital paths around a shaded wireframe Earth.">
+      <canvas id="hero-orbits"></canvas>
+      <div class="scene-top"><span><i class="status-dot"></i> ORBIT SIMULATION</span><span>EARTH · CONCEPT VIEW</span></div>
+      <div class="scene-bottom"><span>ILLUSTRATIVE · NOT TO SCALE</span><span class="scene-cross">+ &nbsp; 00° / 00°</span></div>
+    </div>
+  </div>
+  <div class="stats-row">
+    <div class="stat"><span>Catalogue records</span><strong data-count="5466">0</strong><small>Clean satellite records</small></div>
+    <div class="stat"><span>Orbit classes</span><strong data-count="4">0</strong><small>LEO · MEO · GEO · Elliptical</small></div>
+    <div class="stat"><span>Clustering sample</span><strong data-count="5127">0</strong><small>Eligible satellite records</small></div>
+    <div class="stat"><span>Consensus flags</span><strong data-count="67">0</strong><small>Unusual satellite shortlist</small></div>
+  </div>
+</section>
+
+<section class="section reveal" id="orbit-lab">
+  <div class="section-heading"><div><span class="overline">EXPLORE ORBITAL MOTION</span><h2>Orbit lab</h2></div><p>Select an orbit class and observe its conceptual path around Earth. Compare each class with the actual dataset distribution.</p></div>
+  <div class="lab-grid">
+    <div class="panel orbit-panel">
+      <div class="panel-label"><span><i class="status-dot"></i> ORBIT VISUALIZER</span><span>CONCEPTUAL</span></div>
+      <canvas id="lab-orbits" aria-label="Illustrative orbit animation"></canvas>
+      <div class="lab-controls"><button id="orbit-play" class="utility" aria-pressed="true">Ⅱ Pause</button><label for="speed">Orbit speed <span id="speed-value">1.0×</span></label><input id="speed" type="range" min=".25" max="3" step=".25" value="1"></div>
+      <p class="fineprint">Conceptual geometry and relative motion; not a physical trajectory or live satellite tracking.</p>
+    </div>
+    <div class="panel details-panel">
+      <div class="orbit-select" id="orbit-select" role="group" aria-label="Select orbit class"></div>
+      <div id="orbit-detail" class="orbit-detail" aria-live="polite"></div>
+      <div class="mini-list" id="orbit-distribution"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section reveal" id="analytics">
+  <div class="section-heading"><div><span class="overline">CATALOGUE ANALYTICS</span><h2>Discover the patterns.</h2></div><p>Explore the 5,466 cleaned records from the UCS catalogue. These are historical catalogue data, not a live satellite feed.</p></div>
+  <div class="chart-grid">
+    <article class="panel chart-card tilt"><div class="panel-label">LEADING OPERATOR COUNTRIES</div><h3>Where missions originate</h3><div id="countries-chart" class="bar-list"></div></article>
+    <article class="panel chart-card tilt"><div class="panel-label">MISSION PURPOSE</div><h3>What satellites do</h3><div id="purpose-chart" class="bar-list"></div></article>
+    <article class="panel chart-wide"><div class="panel-label">CUMULATIVE RECORDS BY LAUNCH YEAR</div><h3>Growth across the catalogue</h3><canvas id="growth-chart" class="chart-canvas" aria-label="Cumulative records from the catalogue by launch year"></canvas><p class="fineprint">Cumulative records within the May 2022 snapshot, not historical counts of all launches.</p></article>
+  </div>
+  <article class="panel explorer">
+    <div class="panel-heading"><div><span class="panel-label">FILTER & SEARCH</span><h3>Satellite explorer</h3></div><button id="export-catalogue" class="button secondary">Export CSV ↓</button></div>
+    <div class="filter-row"><label>Satellite / operator search<input id="search" type="search" placeholder="Search Starlink, ISRO, TESS…"></label><label>Orbit class<select id="orbit-filter"></select></label><label>Operator country<select id="country-filter"></select></label></div>
+    <div class="results-line"><strong id="match-count"></strong><button class="text-btn" id="reset-filter">Reset filters</button></div>
+    <div class="table-wrap"><table><thead><tr><th>Name</th><th>Operator country</th><th>Class</th><th>Purpose</th><th>Launch year</th><th>Mass (kg)</th></tr></thead><tbody id="catalogue-body"></tbody></table></div>
+    <div class="pager"><button id="prev-page" class="utility">← Previous</button><span id="page-status"></span><button id="next-page" class="utility">Next →</button></div>
+  </article>
+</section>
+
+<section class="section reveal" id="segments">
+  <div class="section-heading"><div><span class="overline">UNSUPERVISED MACHINE LEARNING</span><h2>Satellite segmentation</h2></div><p>Four K-Means clusters reveal different physical and orbital characteristics. Select a segment to isolate its recorded members.</p></div>
+  <div class="lab-grid segment-grid">
+    <article class="panel"><div class="panel-heading"><span class="panel-label">SAVED K-MEANS RESULTS</span><span class="pill">K=4 · silhouette 0.653</span></div><div id="segment-filters" class="orbit-select"></div><div class="scatter-wrap"><canvas id="scatter" class="chart-canvas" aria-label="Scatter chart: perigee against launch mass by satellite segment"></canvas><div id="scatter-tip" class="tooltip" hidden></div></div><p class="fineprint">Logarithmic axes. Hover over points for satellite details.</p></article>
+    <aside class="panel"><span class="panel-label">SEGMENT PROFILES</span><div id="profiles"></div><p class="fineprint">Cluster IDs are arbitrary. Four clusters selected for interpretability; K=2 has a higher silhouette score.</p></aside>
+  </div>
+  <article class="panel anomaly-panel" id="anomalies"><div class="panel-heading"><div><span class="panel-label">ENSEMBLE ANOMALY DETECTION</span><h3>Signals beyond the ordinary.</h3></div><span class="pill warn">3 of 4 votes</span></div><div class="anomaly-grid"><div><div class="anomaly-total"><strong id="consensus-count">67</strong><span>consensus flags</span></div><div id="detector-chart" class="bar-list"></div><p class="fineprint">Flags are unusual records, not confirmed hazards or errors.</p></div><div><label>Filter detector results<select id="anomaly-filter"></select></label><div class="table-wrap compact"><table><thead><tr><th>Satellite</th><th>Orbit</th><th>Votes</th></tr></thead><tbody id="anomaly-body"></tbody></table></div><button id="export-anomaly" class="button secondary">Export selected records ↓</button></div></div></article>
+</section>
+
+<section class="section reveal" id="models">
+  <div class="section-heading"><div><span class="overline">SUPERVISED MACHINE LEARNING</span><h2>Model comparison.</h2></div><p>Eight classifiers evaluated under random, unseen-operator and launch-time splits. Compare reported scores without retraining a model.</p></div>
+  <div class="model-grid">
+    <div class="panel model-controls"><span class="panel-label">EVALUATION STRATEGY</span><label>Validation scheme<select id="scheme"></select></label><label>Performance metric<select id="metric"><option value="macro_F1">Macro-F1</option><option value="accuracy">Accuracy</option><option value="balanced_acc">Balanced accuracy</option><option value="rare_recall">Rare-orbit recall</option></select></label><div class="leader"><span>Top classifier (selected metric)</span><strong id="leader-name">—</strong><span id="leader-score"></span></div><p class="fineprint">Unseen-operator testing is more representative for unfamiliar operators. These are untuned baseline comparison results. The final model is evaluated separately below.</p></div>
+    <div class="panel chart-card"><span class="panel-label">PERFORMANCE ACROSS CLASSIFIERS</span><div id="model-chart" class="bar-list model-bars"></div></div>
+  </div>
+  <div class="panel final-model">
+    <div class="panel-heading"><div><span class="panel-label">FINAL MODEL · 30 DEC 2026</span><h3>LightGBM + Optuna</h3></div><span class="pill">Trained & exported</span></div>
+    <div class="final-stats"><div><span>Mean unseen-operator macro-F1</span><strong id="final-f1">—</strong></div><div><span>Mean accuracy</span><strong id="final-accuracy">—</strong></div><div><span>Labelled satellites</span><strong>5,463</strong></div><div><span>Operators</span><strong>623</strong></div></div>
+    <div class="final-grid">
+      <div><span class="panel-label">TUNING COMPARISON · MACRO-F1</span><div class="bar-list model-bars" id="final-comparison"></div><p class="fineprint">The tuned-only model scored higher on mean macro-F1; the shipped model adds class weights. Scores are from repeated operator-grouped cross-validation, not performance on new missions.</p></div>
+      <div><span class="panel-label">RECALL PER ORBIT · PARTITION 0</span><div class="bar-list model-bars" id="final-recall"></div><p class="fineprint">MEO and Elliptical are underrepresented. Partition 0 macro-F1: 0.6117 (95% interval 0.4812–0.7019).</p></div>
+    </div>
+    <details class="model-explain"><summary>Model evaluation &amp; explanation figures</summary><div class="figure-grid"><figure><img loading="lazy" src="figures/m06_confusion_matrix.png" alt="Final notebook out-of-fold confusion matrix"><figcaption>Confusion matrix — partition 0</figcaption></figure><figure><img loading="lazy" src="figures/m09_shap.png" alt="SHAP feature importance for the trained LightGBM model"><figcaption>Global SHAP explanation — not individual prediction explanations</figcaption></figure></div></details>
+  </div>
+</section>
+
+<section class="section reveal prediction" id="prediction">
+  <div class="section-heading"><div><span class="overline">ORBIT CLASS PREDICTION</span><h2>Predict a mission orbit.</h2></div><p>Enter launch and mission information. The trained model returns an estimated orbit class without using orbital measurements.</p></div>
+  <div class="lab-grid">
+    <article class="panel prediction-panel"><div class="panel-heading"><h3>Launch &amp; mission profile</h3><span id="model-status" class="pill warn" role="status">Checking model…</span></div><p class="fineprint">Choose the closest recorded category. Numeric fields may be left blank to use the training median. For constellation counts, enter information known at launch where available.</p><form id="prediction-form"><div id="prediction-fields" class="prediction-fields"></div><div class="mission-actions"><button id="predict-button" type="submit" class="button primary" disabled>Predict orbit class <span>→</span></button><button id="example-mission" type="button" class="button secondary">Load example</button></div></form><div id="prediction-feedback" class="notice" role="status"></div></article>
+    <aside class="panel prediction-result" aria-live="polite"><div class="panel-label">PREDICTION OUTPUT</div><div class="signal-graphic" aria-hidden="true"><i></i><i></i><i></i><span>✦</span></div><h3 id="result-orbit">Ready for a mission</h3><p id="result-detail">Submit your profile to get a classification from the trained LightGBM model.</p><div id="result-scores" class="bar-list result-scores" hidden></div><p class="fineprint" id="score-note" hidden>Normalized class-weighted scores; not calibrated confidence. The model classifies orbit type, not future position or orbit trajectory.</p><div id="prediction-warnings"></div><button id="view-predicted" class="button secondary" hidden>Explore predicted orbit →</button><button id="export-mission" class="button secondary" disabled>Download mission result ↓</button><p class="fineprint">2022 catalogue. Sparse MEO and Elliptical examples and catalogue-derived constellation features limit generalization.</p></aside>
+  </div>
+</section>
+</main>
+<footer><a class="brand" href="#home"><span class="brandmark"><i></i></span><span>SPACE<span>PRO</span></span></a><div><strong>Space & Satellite Analytics</strong><p>Abhijith S Kurup · Prithvi Vinayak P · Sandhiya Sivanandan</p><p>UCS Satellite Database, 1 May 2022 · Saved analysis + trained orbit classifier · Not live tracking</p></div><a href="#home">Back to top ↑</a></footer>
+<noscript>Enable JavaScript to use the interactive analytics and orbit visualizer.</noscript>
+</body>
+</html>
